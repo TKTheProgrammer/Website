@@ -1,36 +1,63 @@
 import { useState } from 'react'
 import { X, Calendar, Users, Sparkles } from 'lucide-react'
 
+// Import all images properly
+import img1 from '../assets/Youth Festival - Faith in Business/1.jpeg'
+import img2 from '../assets/Youth Festival - Faith in Business/2.jpeg'
+import img3 from '../assets/Youth Festival - Faith in Business/3.jpg'
+import img4 from '../assets/Youth Festival - Faith in Business/4.jpg'
+import img5 from '../assets/Youth Festival - Faith in Business/5.jpg'
+import img6 from '../assets/Youth Festival - Faith in Business/6.jpg'
+import img7 from '../assets/Youth Festival - Faith in Business/7.jpg'
+import img8 from '../assets/Youth Festival - Faith in Business/8.jpg'
+import img9 from '../assets/Youth Festival - Faith in Business/9.jpg'
+import img10 from '../assets/Youth Festival - Faith in Business/10.jpg'
+import img11 from '../assets/Youth Festival - Faith in Business/11.jpg'
+import img12 from '../assets/Youth Festival - Faith in Business/12.jpg'
+import img13 from '../assets/Youth Festival - Faith in Business/13.jpg'
+import img14 from '../assets/Youth Festival - Faith in Business/14.jpg'
+import img15 from '../assets/Youth Festival - Faith in Business/15.jpg'
+import img16 from '../assets/Youth Festival - Faith in Business/16.jpg'
+import img17 from '../assets/Youth Festival - Faith in Business/17.jpg'
+import img18 from '../assets/Youth Festival - Faith in Business/18.jpg'
+import img19 from '../assets/Youth Festival - Faith in Business/19.jpg'
+import img20 from '../assets/Youth Festival - Faith in Business/20.jpg'
+import img21 from '../assets/Youth Festival - Faith in Business/21.jpg'
+import img22 from '../assets/Youth Festival - Faith in Business/22.jpg'
+import img23 from '../assets/Youth Festival - Faith in Business/23.jpg'
+import img24 from '../assets/Youth Festival - Faith in Business/24.jpg'
+import img25 from '../assets/Youth Festival - Faith in Business/25.jpg'
+
 const Gallery = () => {
   const [selectedImage, setSelectedImage] = useState(null)
 
-  // Import all images
+  // Use imported images
   const images = [
-    { src: '/src/assets/Youth Festival - Faith in Business/1.jpeg', alt: 'Youth Festival - Faith in Business' },
-    { src: '/src/assets/Youth Festival - Faith in Business/2.jpeg', alt: 'Youth Festival - Faith in Business' },
-    { src: '/src/assets/Youth Festival - Faith in Business/3.jpg', alt: 'Youth Festival - Faith in Business' },
-    { src: '/src/assets/Youth Festival - Faith in Business/4.jpg', alt: 'Youth Festival - Faith in Business' },
-    { src: '/src/assets/Youth Festival - Faith in Business/5.jpg', alt: 'Youth Festival - Faith in Business' },
-    { src: '/src/assets/Youth Festival - Faith in Business/6.jpg', alt: 'Youth Festival - Faith in Business' },
-    { src: '/src/assets/Youth Festival - Faith in Business/7.jpg', alt: 'Youth Festival - Faith in Business' },
-    { src: '/src/assets/Youth Festival - Faith in Business/8.jpg', alt: 'Youth Festival - Faith in Business' },
-    { src: '/src/assets/Youth Festival - Faith in Business/9.jpg', alt: 'Youth Festival - Faith in Business' },
-    { src: '/src/assets/Youth Festival - Faith in Business/10.jpg', alt: 'Youth Festival - Faith in Business' },
-    { src: '/src/assets/Youth Festival - Faith in Business/11.jpg', alt: 'Youth Festival - Faith in Business' },
-    { src: '/src/assets/Youth Festival - Faith in Business/12.jpg', alt: 'Youth Festival - Faith in Business' },
-    { src: '/src/assets/Youth Festival - Faith in Business/13.jpg', alt: 'Youth Festival - Faith in Business' },
-    { src: '/src/assets/Youth Festival - Faith in Business/14.jpg', alt: 'Youth Festival - Faith in Business' },
-    { src: '/src/assets/Youth Festival - Faith in Business/15.jpg', alt: 'Youth Festival - Faith in Business' },
-    { src: '/src/assets/Youth Festival - Faith in Business/16.jpg', alt: 'Youth Festival - Faith in Business' },
-    { src: '/src/assets/Youth Festival - Faith in Business/17.jpg', alt: 'Youth Festival - Faith in Business' },
-    { src: '/src/assets/Youth Festival - Faith in Business/18.jpg', alt: 'Youth Festival - Faith in Business' },
-    { src: '/src/assets/Youth Festival - Faith in Business/19.jpg', alt: 'Youth Festival - Faith in Business' },
-    { src: '/src/assets/Youth Festival - Faith in Business/20.jpg', alt: 'Youth Festival - Faith in Business' },
-    { src: '/src/assets/Youth Festival - Faith in Business/21.jpg', alt: 'Youth Festival - Faith in Business' },
-    { src: '/src/assets/Youth Festival - Faith in Business/22.jpg', alt: 'Youth Festival - Faith in Business' },
-    { src: '/src/assets/Youth Festival - Faith in Business/23.jpg', alt: 'Youth Festival - Faith in Business' },
-    { src: '/src/assets/Youth Festival - Faith in Business/24.jpg', alt: 'Youth Festival - Faith in Business' },
-    { src: '/src/assets/Youth Festival - Faith in Business/25.jpg', alt: 'Youth Festival - Faith in Business' }
+    { src: img1, alt: 'Youth Festival - Faith in Business 1' },
+    { src: img2, alt: 'Youth Festival - Faith in Business 2' },
+    { src: img3, alt: 'Youth Festival - Faith in Business 3' },
+    { src: img4, alt: 'Youth Festival - Faith in Business 4' },
+    { src: img5, alt: 'Youth Festival - Faith in Business 5' },
+    { src: img6, alt: 'Youth Festival - Faith in Business 6' },
+    { src: img7, alt: 'Youth Festival - Faith in Business 7' },
+    { src: img8, alt: 'Youth Festival - Faith in Business 8' },
+    { src: img9, alt: 'Youth Festival - Faith in Business 9' },
+    { src: img10, alt: 'Youth Festival - Faith in Business 10' },
+    { src: img11, alt: 'Youth Festival - Faith in Business 11' },
+    { src: img12, alt: 'Youth Festival - Faith in Business 12' },
+    { src: img13, alt: 'Youth Festival - Faith in Business 13' },
+    { src: img14, alt: 'Youth Festival - Faith in Business 14' },
+    { src: img15, alt: 'Youth Festival - Faith in Business 15' },
+    { src: img16, alt: 'Youth Festival - Faith in Business 16' },
+    { src: img17, alt: 'Youth Festival - Faith in Business 17' },
+    { src: img18, alt: 'Youth Festival - Faith in Business 18' },
+    { src: img19, alt: 'Youth Festival - Faith in Business 19' },
+    { src: img20, alt: 'Youth Festival - Faith in Business 20' },
+    { src: img21, alt: 'Youth Festival - Faith in Business 21' },
+    { src: img22, alt: 'Youth Festival - Faith in Business 22' },
+    { src: img23, alt: 'Youth Festival - Faith in Business 23' },
+    { src: img24, alt: 'Youth Festival - Faith in Business 24' },
+    { src: img25, alt: 'Youth Festival - Faith in Business 25' }
   ]
 
   const speakers = [
